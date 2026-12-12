@@ -1,4 +1,13 @@
 # Portfolio-Website
+
+## Portfolio Website
+
+A one-page portfolio with a full-page section layout and separate desktop and compact navigation controls.
+
+Narrow the viewport and check the menu open and close controls; then check the section navigation at desktop width.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
 Everything is simple. A specialist's portfolio is a list of work or projects completed by him. A portfolio is needed in order to show his professional level.
 ## Portfolio: https://portfolio-magamed.netlify.app/
 
