@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Troubleshoot section scrolling without changing the menu
+
+The page loads fullPage.js resources in [index.html](index.html), and [script.js](script.js) initializes its section scrolling separately from the compact menu click handlers. If the portfolio sections still appear but scrolling no longer snaps between them, check the fullPage.js asset requests and initialization before changing the menu CSS.
