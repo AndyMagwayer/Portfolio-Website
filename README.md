@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Trace the skills bar widths
+
+The skill bars in [index.html](index.html) carry their display values in `data-percent`. The section callback in [script.js](script.js) reads that attribute and sets each bar’s width. Edit the data value when adjusting a bar rather than changing only its color or common CSS.
