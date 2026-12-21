@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Verify the contact endpoint before deployment
+
+The form in [index.html](index.html) posts to `contact.php`, but that file is not present in this checkout. A static preview can show and validate the fields but cannot demonstrate delivery. Connect and test an endpoint with sample data before describing the form as functional.
