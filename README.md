@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Stop the typing timer after the final character
+
+In [script.js](script.js), the `writeText` helper schedules an 80ms interval and increments `current` while characters remain, but it never clears the interval after the text finishes. The text stops changing while the callback continues to run. When adapting the helper, retain the interval handle and clear it when the final character is written; if the animation can restart, clear any previous handle first. Inspect timer behavior separately from full-page scrolling.
