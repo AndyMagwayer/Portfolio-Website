@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Use keyboard-operable compact navigation controls
+
+The compact navigation in [index.html](index.html) opens and closes via `i.fa-bars` and `i.fa-times` icons. [script.js](script.js) attaches click handlers to those icons, but the markup does not make them native focusable controls. When adapting the mobile menu, use named buttons with keyboard activation while preserving the icon styling. Test Tab, Enter and Space with the navigation drawer closed and open.
