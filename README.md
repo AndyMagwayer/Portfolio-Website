@@ -40,3 +40,8 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+
+## Establish the mobile viewport before testing breakpoints
+
+[main.css](main.css) includes compact-layout rules for viewport widths below 500px and 400px, but [index.html](index.html) does not include a viewport meta tag. A mobile browser may lay the page out in a wider compatibility viewport, leaving those breakpoints inactive. Compare the CSS viewport width with the phone screen in responsive tools; add `width=device-width, initial-scale=1` when adapting the prototype, then check both breakpoints independently.
