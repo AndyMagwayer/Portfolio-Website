@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Keep full-page navigation menu anchor names consistent
+
+[script.js](script.js) configures fullPage anchors `home`, `about`, `portfolio`, `contact`, and `connect`, while the header and drawer list items in [index.html](index.html) use `data-menuanchor` values `secondPage`, `thirdPage`, and `fourthPage`. The links themselves use the configured anchor names. When adapting the menu, compare active-item state with the current section and match the data attributes to the configured anchors as well as the link fragments.
