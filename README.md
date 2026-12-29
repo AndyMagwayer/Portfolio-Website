@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Verify a safe selector for the smooth-scroll links
+
+[script.js](script.js) installs a handler using `$("a[href*=#]:not([href=#])")`. The attribute selector values contain an unquoted `#`, which can be rejected by selector engines. Inspect the console during page initialization before diagnosing missing scrolling; when adapting this block, use quoted values (`a[href*="#"]:not([href="#"])`) and test a same-document link. Keep the separate fullPage handlers in the test too.
