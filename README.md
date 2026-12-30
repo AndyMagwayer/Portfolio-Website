@@ -40,3 +40,8 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+
+## Avoid queuing skill-bar animations on repeated visits
+
+In [script.js](script.js), the fullPage section-load callback animates every `.skillbar-bar` to its `data-percent` value over 2500ms whenever the second section loads. Quickly leaving and revisiting that section can enqueue another animation before the previous one finishes. Test repeated visits and, if adapting the effect, stop or replace the outstanding animation before scheduling the next one.
