@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Keep document metadata and the visible heading separate
+
+The head in [index.html](index.html) contains two `title` elements. The visible heading in the first section is a separate element. When adapting this portfolio, keep one descriptive document title and check the browser tab after reload; do not rely on the first hero heading to resolve duplicate head metadata.
