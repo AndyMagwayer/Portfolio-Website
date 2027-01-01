@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Keep contact field labels visible while typing
+
+The three visible form fields in [index.html](index.html) use placeholders for Name, Email and Message, with no associated labels. Their hints vanish after typing. When adapting the contact form, provide persistent labels tied to the existing unique field IDs and inspect the accessible names after typing dummy values. This is independent of whether a submission endpoint is available.
