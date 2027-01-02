@@ -40,3 +40,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 https://www.instagram.com/andymagwayer/
 <br>
 https://dashboard.clerk.com/
+
+## Keep closed drawer links out of the keyboard sequence
+
+[main.css](main.css) starts `.nav-screen` at `right: -285px`, while [script.js](script.js) animates the same position to close it. Moving the drawer offscreen does not hide its links from keyboard focus. When adapting the compact navigation, synchronize its hidden/inert state with open and close actions, then Tab through the page while it is closed to confirm focus does not disappear into the drawer.
